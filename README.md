@@ -1,3 +1,5 @@
+> **Archived.** AR experiments from 2021 to 2024. The finished work is in [InteriorDesign](https://github.com/QasimJaffry/InteriorDesign). Kept for reference and no longer maintained. My current work is on [my profile](https://github.com/QasimJaffry).
+
 # Viro Starter Kit
 
 This is a new [**React Native**](https://reactnative.dev) project, set up with `@viro-community/react-viro`.
